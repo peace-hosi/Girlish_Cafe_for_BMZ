@@ -40,7 +40,7 @@
 //画像定義,filename,,,,,,,,,,,,,,,,,,,,
 #IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bomb\*|1P|.png,			//0,,,,,,,,,,,,,,,,,,,
 #IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\disablelane\*|1P|.png,		//1,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame\*|1P|.png,			//2,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|\frame.png,			//2,,,,,,,,,,,,,,,,,,,
 #IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\fullcombo\*|1P|.png,		//3,,,,,,,,,,,,,,,,,,,
 #IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\gauge\*|1P|.png,			//4,,,,,,,,,,,,,,,,,,,
 #IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\lanecover\*|1P|.png,		//5,,,,,,,,,,,,,,,,,,,
@@ -132,14 +132,20 @@
 //回転部分,,,,,,,,,,,,,,,,,,,,,
 //op4=1で皿回転が加わります(元の回転は無視されます),,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
-#IF,950
+#IF,952
 #SRC_IMAGE,0,7,0,0,66,66,1,1,0,0,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,op4
-#DST_IMAGE,0,0,536,559,87,87,0,255,255,255,255,0,0,0,0,0,0,0,0,0,1
+#DST_IMAGE,0,0,520,543,54,54,0,255,255,255,255,0,0,0,0,0,0,0,0,0,1
 #ENDIF
-#IF,951
+#IF,953
 #SRC_IMAGE,0,7,0,0,66,66,1,1,0,0,0,0,0,,,,,,,,
-#DST_IMAGE,0,0,509,537,66,66,0,255,255,255,255,0,0,0,0,0,0,0,0,0,101
+//DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,op4
+#DST_IMAGE,0,0,532,543,54,54,0,255,255,255,255,0,0,0,0,0,0,0,0,0,1
+#ENDIF
+#IF,954
+#SRC_IMAGE,0,7,0,0,66,66,1,1,0,0,0,0,0,,,,,,,,
+//DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,op4
+#DST_IMAGE,0,0,508,543,54,54,0,255,255,255,255,0,0,0,0,0,0,0,0,0,1
 #ENDIF
 
 //フォーク,,,,,,,,,,,,,,,,,,,,,
@@ -492,18 +498,18 @@
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,264,63,262,47,1,1,0,0,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,667,646,393,71,0,255,255,255,255,1,0,0,0,0,0,32,39,0,
+#DST_IMAGE,0,0,667,645,393,71,0,255,255,255,255,1,0,0,0,0,0,32,39,0,
 
 //グラフパーツFirstTry(“FIRST TRY”),,,//option100 NOT PLAYED,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,264,47,80,15,1,1,0,0,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,500,667,670,120,23,0,0,255,255,255,1,0,0,0,1000,0,32,39,100,
-#DST_IMAGE,0,1000,667,670,120,23,0,255,255,255,255,1,0,0,0,,,,,,
-#DST_IMAGE,0,2000,667,670,120,23,0,255,255,255,255,1,0,0,0,,,,,,
-#DST_IMAGE,0,3000,667,670,120,23,0,0,255,255,255,1,0,0,0,,,,,,
-#DST_IMAGE,0,4000,667,670,120,23,0,0,255,255,255,1,0,0,0,,,,,,
-#DST_IMAGE,0,5000,667,670,120,23,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,500,667,669,120,23,0,0,255,255,255,1,0,0,0,1000,0,32,39,100,
+#DST_IMAGE,0,1000,667,669,120,23,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,2000,667,669,120,23,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,3000,667,669,120,23,0,0,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,4000,667,669,120,23,0,0,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,5000,667,669,120,23,0,255,255,255,255,1,0,0,0,,,,,,
 
 
 ///確定描画（ライン）,,,,,,,,,,,,,,,,,,,,,
@@ -511,25 +517,25 @@
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,1,1,1,1,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,899,648,2,67,0,255,255,255,255,1,0,0,0,0,40,32,39,223,
+#DST_IMAGE,0,0,899,647,2,67,0,255,255,255,255,1,0,0,0,0,40,32,39,223,
 
 //A確定,//option222 A確定,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,1,1,1,1,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,922,648,1,67,0,255,255,255,255,1,0,0,0,0,40,32,39,222,
+#DST_IMAGE,0,0,922,647,1,67,0,255,255,255,255,1,0,0,0,0,40,32,39,222,
 
 //AA確定,//option221 AA確定,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,1,1,1,1,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,944,648,2,67,0,255,255,255,255,1,0,0,0,0,40,32,39,221,
+#DST_IMAGE,0,0,944,647,2,67,0,255,255,255,255,1,0,0,0,0,40,32,39,221,
 
 //AAA確定,//option220 AAA確定,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,1,1,1,1,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,967,648,1,67,0,255,255,255,255,1,0,0,0,0,40,32,39,220,
+#DST_IMAGE,0,0,967,647,1,67,0,255,255,255,255,1,0,0,0,0,40,32,39,220,
 
 
 ///確定描画（吹き出し）,,,,,,,,,,,,,,,,,,,,,
@@ -537,96 +543,96 @@
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,345,32,25,30,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,880,651,37,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,223,
-#DST_IMAGE,0,1000,880,606,37,45,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,0,880,650,37,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,223,
+#DST_IMAGE,0,1000,880,605,37,45,0,255,255,255,255,1,0,0,0,,,,,,
 
 //A確定,//option222 A確定,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,371,32,25,30,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,902,651,38,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,222,
-#DST_IMAGE,0,1000,902,606,38,45,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,0,902,650,38,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,222,
+#DST_IMAGE,0,1000,902,605,38,45,0,255,255,255,255,1,0,0,0,,,,,,
 
 //AA確定,//option221 AA確定,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,397,32,25,30,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,925,651,37,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,221,
-#DST_IMAGE,0,1000,925,606,37,45,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,0,925,650,37,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,221,
+#DST_IMAGE,0,1000,925,605,37,45,0,255,255,255,255,1,0,0,0,,,,,,
 
 //AAA確定,//option220 AAA確定,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,423,32,25,30,1,1,0,40,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,947,651,38,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,220,
-#DST_IMAGE,0,1000,947,606,38,45,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,0,947,650,38,0,0,0,255,255,255,1,0,0,0,1000,40,32,39,220,
+#DST_IMAGE,0,1000,947,605,38,45,0,255,255,255,255,1,0,0,0,,,,,,
 
 
 //ターゲット名,//string1 ターゲット・対戦相手名,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),font,st,align,edit,,,,,,,,,,,,,,,,
 #SRC_TEXT,0,2,1,1,0,,,,,,,,,,,,,,,,
 //DST定義,(NULL),time,x,y,w,size,acc,a,r,g,b,blend,filter,(NULL),(NULL),loop,timer,op,op,op,
-#DST_TEXT,0,0,727,693,113,30,0,160,255,255,255,1,1,0,0,0,0,32,39,0,
+#DST_TEXT,0,0,727,692,113,30,0,160,255,255,255,1,1,0,0,0,0,32,39,0,
 
 //SRC定義,(NULL),font,st,align,edit,,,,,,,,,,,,,,,,
 #SRC_TEXT,0,2,1,1,0,,,,,,,,,,,,,,,,
 //DST定義,(NULL),time,x,y,w,size,acc,a,r,g,b,blend,filter,(NULL),(NULL),loop,timer,op,op,op,
-#DST_TEXT,0,0,727,693,113,30,0,128,255,255,255,5,1,0,0,0,0,32,39,0,
+#DST_TEXT,0,0,727,692,113,30,0,128,255,255,255,5,1,0,0,0,0,32,39,0,
 
 
 //now score,//type10 1P EXSCORE,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,type,muki,op3,,,,,,,,
 #SRC_BARGRAPH,0,12,523,1,135,9,1,1,0,0,10,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_BARGRAPH,0,250,787,651,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
-#DST_BARGRAPH,0,1250,787,651,202,13,2,255,255,255,255,1,0,0,0,,,,,,
+#DST_BARGRAPH,0,250,787,650,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
+#DST_BARGRAPH,0,1250,787,650,202,13,2,255,255,255,255,1,0,0,0,,,,,,
 
 //mybest bg,//type13 1P HIGHSCORE最終値,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,type,muki,op3,,,,,,,,
 #SRC_BARGRAPH,0,12,523,31,136,11,1,1,0,0,13,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_BARGRAPH,0,250,787,673,0,17,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
-#DST_BARGRAPH,0,1250,787,673,204,17,2,255,255,255,255,1,0,0,0,,,,,,
+#DST_BARGRAPH,0,250,787,672,0,17,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
+#DST_BARGRAPH,0,1250,787,672,204,17,2,255,255,255,255,1,0,0,0,,,,,,
 
 //mybest(FirstTry),//type10 1P EXSCORE,,,,//option100 NOT PLAYED,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,type,muki,op3,,,,,,,,
 #SRC_BARGRAPH,0,12,523,11,135,9,1,1,0,0,10,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_BARGRAPH,0,250,787,675,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,100,
-#DST_BARGRAPH,0,1250,787,675,202,13,2,255,255,255,255,1,0,0,0,,,,,,
+#DST_BARGRAPH,0,250,787,674,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,100,
+#DST_BARGRAPH,0,1250,787,674,202,13,2,255,255,255,255,1,0,0,0,,,,,,
 
 //mybest,//type12 1P HIGHSCORE現在値,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,type,muki,op3,,,,,,,,
 #SRC_BARGRAPH,0,12,523,11,135,9,1,1,0,0,12,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_BARGRAPH,0,250,787,675,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
-#DST_BARGRAPH,0,1250,787,675,202,13,2,255,255,255,255,1,0,0,0,,,,,,
+#DST_BARGRAPH,0,250,787,674,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
+#DST_BARGRAPH,0,1250,787,674,202,13,2,255,255,255,255,1,0,0,0,,,,,,
 
 //target bg,//type15 2P(target) EXSCORE最終値,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,type,muki,op3,,,,,,,,
 #SRC_BARGRAPH,0,12,523,31,136,11,1,1,0,0,15,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_BARGRAPH,0,250,787,697,0,17,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
-#DST_BARGRAPH,0,1250,787,697,204,17,2,255,255,255,255,1,0,0,0,,,,,,
+#DST_BARGRAPH,0,250,787,696,0,17,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
+#DST_BARGRAPH,0,1250,787,696,204,17,2,255,255,255,255,1,0,0,0,,,,,,
 
 //target,//type14 2P(target) EXSCORE現在値,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,type,muki,op3,,,,,,,,
 #SRC_BARGRAPH,0,12,523,21,135,9,1,1,0,0,14,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_BARGRAPH,0,250,787,699,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
-#DST_BARGRAPH,0,1250,787,699,202,13,2,255,255,255,255,1,0,0,0,,,,,,
+#DST_BARGRAPH,0,250,787,698,0,13,2,255,255,255,255,1,0,0,0,1250,0,32,39,0,
+#DST_BARGRAPH,0,1250,787,698,202,13,2,255,255,255,255,1,0,0,0,,,,,,
 
 //MY EXSCORE,//number101 exscore,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,111,205,88,12,11,1,0,0,101,0,4,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,1064,676,12,18,0,255,255,255,255,1,0,0,0,0,0,32,39,0,
+#DST_NUMBER,0,0,1064,675,12,18,0,255,255,255,255,1,0,0,0,0,0,32,39,0,
 
 //TARGET EXSCORE,//number151 ターゲット現在値,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,111,205,88,12,11,1,0,0,151,0,4,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,1064,696,12,18,0,255,255,255,255,1,0,0,0,0,0,32,39,0,
+#DST_NUMBER,0,0,1064,695,12,18,0,255,255,255,255,1,0,0,0,0,0,32,39,0,
 
 //mybest、targetとの差,,,,,,,,,,,,,,,,,,,,,
 #IF,39,,,,,,,,,,,,,,,,,,,,
@@ -638,35 +644,35 @@
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,0,1408,816,24,12,2,0,0,152,0,2,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,773,661,102,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
+#DST_NUMBER,0,0,773,660,102,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
 //数値,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,111,205,96,24,12,2,0,0,152,0,4,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,875,661,12,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
+#DST_NUMBER,0,0,875,660,12,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
 //target差分,,,,,,,,,,,,,,,,,,,,,
 //number153 ターゲットと1pスコアの差,,,,,,,,,,,,,,,,,,,,,
 //”TARGET”,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,0,1433,816,24,12,2,0,0,153,0,2,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,773,684,102,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
+#DST_NUMBER,0,0,773,683,102,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
 //数値,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,111,205,96,24,12,2,0,0,153,0,4,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,875,684,12,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
+#DST_NUMBER,0,0,875,683,12,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,-100,
 //自己ベなし,,,,,,,,,,,,,,,,,,,,,
 //”TARGET”,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,0,1433,816,24,12,2,0,0,153,0,2,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,773,684,102,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,100,
+#DST_NUMBER,0,0,773,683,102,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,100,
 //数値,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(null),gr,x,y,w,h,div_x,div_y,cycle,timer,num,align,keta,,,,,,,,
 #SRC_NUMBER,0,12,111,205,96,24,12,2,0,0,153,0,4,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NUMBER,0,0,875,684,12,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,100,
+#DST_NUMBER,0,0,875,683,12,18,0,255,255,255,255,1,0,0,0,0,0,32,-34,100,
 #ENDIF,,,,,,,,,,,,,,,,,,,,,
 
 ////////////////////////////////////////////////////////////////////////////////////////////////,,,,,,,,,,,,,,,,,,,,,
@@ -1384,43 +1390,43 @@
 //SRC定義,index,gr,x,y,w,h,div_x,div_y,cycle,timer,noshift,op2,op3,,,,,,,,
 #SRC_NOWJUDGE_1P,0,6,216,167,107,66,1,2,75,46,0,0,0,,,,,,,,
 //DST定義,index,time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NOWJUDGE_1P,0,0,320,330,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
-#DST_NOWJUDGE_1P,0,500,320,330,161,50,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_NOWJUDGE_1P,0,0,320,380,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
+#DST_NOWJUDGE_1P,0,500,320,380,161,50,0,255,255,255,255,1,0,0,0,,,,,,
 
 //見逃しPoor index = 1,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,index,gr,x,y,w,h,div_x,div_y,cycle,timer,noshift,op2,op3,,,,,,,,
 #SRC_NOWJUDGE_1P,1,6,216,167,107,66,1,2,75,46,0,0,0,,,,,,,,
 //DST定義,index,time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NOWJUDGE_1P,1,0,320,330,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
-#DST_NOWJUDGE_1P,1,500,320,330,161,50,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_NOWJUDGE_1P,1,0,320,380,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
+#DST_NOWJUDGE_1P,1,500,320,380,161,50,0,255,255,255,255,1,0,0,0,,,,,,
 
 //Bad index = 2,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,index,gr,x,y,w,h,div_x,div_y,cycle,timer,noshift,op2,op3,,,,,,,,
 #SRC_NOWJUDGE_1P,2,6,108,167,107,66,1,2,75,46,0,0,0,,,,,,,,
 //DST定義,index,time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NOWJUDGE_1P,2,0,320,330,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
-#DST_NOWJUDGE_1P,2,500,320,330,161,50,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_NOWJUDGE_1P,2,0,320,380,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
+#DST_NOWJUDGE_1P,2,500,320,380,161,50,0,255,255,255,255,1,0,0,0,,,,,,
 
 //Good index = 3,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,index,gr,x,y,w,h,div_x,div_y,cycle,timer,noshift,op2,op3,,,,,,,,
 #SRC_NOWJUDGE_1P,3,6,0,167,107,66,1,2,75,46,0,0,0,,,,,,,,
 //DST定義,index,time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NOWJUDGE_1P,3,0,320,330,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
-#DST_NOWJUDGE_1P,3,500,320,330,161,50,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_NOWJUDGE_1P,3,0,320,380,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
+#DST_NOWJUDGE_1P,3,500,320,380,161,50,0,255,255,255,255,1,0,0,0,,,,,,
 
 //Great index = 4,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,index,gr,x,y,w,h,div_x,div_y,cycle,timer,noshift,op2,op3,,,,,,,,
 #SRC_NOWJUDGE_1P,4,6,0,99,107,66,1,2,75,46,0,0,0,,,,,,,,
 //DST定義,index,time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NOWJUDGE_1P,4,0,320,330,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
-#DST_NOWJUDGE_1P,4,500,320,330,161,50,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_NOWJUDGE_1P,4,0,320,380,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
+#DST_NOWJUDGE_1P,4,500,320,380,161,50,0,255,255,255,255,1,0,0,0,,,,,,
 
 //PERFECT index = 5,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,index,gr,x,y,w,h,div_x,div_y,cycle,timer,noshift,op2,op3,,,,,,,,
 #SRC_NOWJUDGE_1P,5,6,0,0,107,99,1,3,125,46,0,0,0,,,,,,,,
 //DST定義,index,time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_NOWJUDGE_1P,5,0,320,330,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
-#DST_NOWJUDGE_1P,5,500,320,330,161,50,0,255,255,255,255,1,0,0,0,,,,,,
+#DST_NOWJUDGE_1P,5,0,320,380,161,50,0,255,255,255,255,1,0,0,0,-1,46,0,0,0,
+#DST_NOWJUDGE_1P,5,500,320,380,161,50,0,255,255,255,255,1,0,0,0,,,,,,
 
 //コンボカウント,,,,,,,,,,,,,,,,,,,,,
 //DST_JUDGEからの相対位置になります。それ以外は#DST_NUMBERと同じです,,,,,,,,,,,,,,,,,,,,,
@@ -1453,11 +1459,11 @@
 
 // BMZ FAST/SLOW (timer 46, options 1242 / 1243)
 #SRC_IMAGE,0,17,160,0,160,24,1,1,0,0,0,0,0
-#DST_IMAGE,0,0,335,304,120,18,0,255,255,255,255,1,0,0,0,-1,46,1242,0,0,100
-#DST_IMAGE,0,500,335,304,120,18,0,255,255,255,255,1,0,0,0,-1,46,1242,0,0,100
+#DST_IMAGE,0,0,335,361,120,18,0,255,255,255,255,1,0,0,0,-1,46,1242,0,0,100
+#DST_IMAGE,0,500,335,361,120,18,0,255,255,255,255,1,0,0,0,-1,46,1242,0,0,100
 #SRC_IMAGE,0,17,320,0,160,24,1,1,0,0,0,0,0
-#DST_IMAGE,0,0,335,304,120,18,0,255,255,255,255,1,0,0,0,-1,46,1243,0,0,100
-#DST_IMAGE,0,500,335,304,120,18,0,255,255,255,255,1,0,0,0,-1,46,1243,0,0,100
+#DST_IMAGE,0,0,335,361,120,18,0,255,255,255,255,1,0,0,0,-1,46,1243,0,0,100
+#DST_IMAGE,0,500,335,361,120,18,0,255,255,255,255,1,0,0,0,-1,46,1243,0,0,100
 
 ///////////////////////////////////////////////////////////////////////,,,,,,,,,,,,,,,,,,,,,
 
@@ -1477,8 +1483,8 @@
 //SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
 #SRC_IMAGE,0,12,67,1,95,19,1,1,0,0,0,0,0,,,,,,,,
 //DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,1000,326,417,143,0,2,255,255,255,255,1,1,0,0,1500,40,33,0,0,
-#DST_IMAGE,0,1500,326,388,143,29,2,255,255,255,255,1,0,0,0,,,,,,
+#DST_IMAGE,0,1000,326,632,143,0,2,255,255,255,255,1,1,0,0,1500,40,33,0,0,
+#DST_IMAGE,0,1500,326,603,143,29,2,255,255,255,255,1,0,0,0,,,,,,
 
 //ゴースト,,,,,,,,,,,,,,,,,,,,,
 //TYPE A,,,,,,,,,,,,,,,,,,,,,
@@ -1564,20 +1570,11 @@
 
 ////////////////////////////////////////////////////////////////////////////////////////////////,,,,,,,,,,,,,,,,,,,,,
 
-//welcome,,,,,,,,,,,,,,,,,,,,,
-//SRC定義,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,op1,op2,op3,,,,,,,,
-#SRC_IMAGE,0,12,163,1,210,12,1,1,0,0,0,0,0,,,,,,,,
-//DST定義,(NULL),time,x,y,w,h,acc,a,r,g,b,blend,filter,angle,center,loop,timer,op1,op2,op3,
-#DST_IMAGE,0,0,696,14,315,18,0,255,255,255,255,1,0,0,0,-1,40,81,0,0,
-#DST_IMAGE,0,1850,696,14,315,18,0,255,255,255,255,1,0,0,0,,,,,,
-#DST_IMAGE,0,2000,696,14,315,18,0,0,255,255,255,1,0,0,0,,,,,,
+// Welcome is loaded together with the title from frame_layout.
 
 //タイトル,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),font,st,align,edit,,,,,,,,,,,,,,,,
-#SRC_TEXT,0,5,10,1,0,,,,,,,,,,,,,,,,
-//DST定義,(NULL),time,x,y,w,size,acc,a,r,g,b,blend,filter,(NULL),(NULL),loop,timer,(NULL),(NULL),(NULL),
-#DST_TEXT,0,2000,854,6,450,30,0,0,255,255,255,1,0,0,0,2150,40,81,0,0,
-#DST_TEXT,0,2150,854,6,450,30,0,255,255,255,255,1,0,0,0,,,,,,
+#INCLUDE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|\title.csv
 
 ////////////////////////////////////////////////////////////////////////////////////////////////,,,,,,,,,,,,,,,,,,,,,
 

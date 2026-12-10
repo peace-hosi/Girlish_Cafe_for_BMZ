@@ -1,5 +1,6 @@
 //,type,title,maker,thumbnail...
 #INFORMATION,1,Girlish Cafe BMZ v5 (5KEYS),Johnny / KOZiRO,LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\Girlish_Cafe.png
+#RESOLUTION,1
 //typeは,,,,
 //0 7KEYS,,,,
 //1 5KEYS,,,,
@@ -27,7 +28,7 @@
 
 //画像追加型カスタマイズ
 #CUSTOMFILE,DISPLAY JUDGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\judge\*|1P|.png,OFF
-#CUSTOMFILE,FRAME,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame\*|1P|.png,DEFAULT
+#CUSTOMFILE,FRAME,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|,DEFAULT
 #CUSTOMFILE,TURN TABLE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\turntable\*|1P|.png,HOTCAKE
 #CUSTOMFILE,BOMB,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bomb\*|1P|.png,DEFAULT
 #CUSTOMFILE,LANE COVER,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\lanecover\*|1P|.png,ALICE
@@ -47,9 +48,8 @@
 //必須ではありませんが、起動が少しばかり高速になります。,,,,,,,,
 // BMZ custom offsets: x,y,w,h,r,a
 #CUSTOMOFFSET,FAST/SLOW offset,100,1,1,1,1,0,1
-#CUSTOMOFFSET,Turntable offset,101,1,1,1,1,0,1
 #CUSTOMOFFSET,Mascot offset,102,1,1,1,1,0,1
-#CUSTOMOPTION,Turntable adjustment,950,Keep current,Custom offset (test)
+#CUSTOMOPTION,全体移動（皿補正）,952,中央 (X:0),左寄せ (X:-12),右寄せ (X:12)
 
 #ENDOFHEADER,,,,,,,,
 

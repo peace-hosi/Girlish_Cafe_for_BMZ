@@ -1,5 +1,7 @@
 # Girlish Cafe for BMZ
 
+![スクリーンショット](docs/images/ss.png)
+
 LR2用プレイスキン「Girlish Cafe」（Ver.2014_05_10）をベースに、[BMZ Player](https://github.com/hyrorre/bmz-player) 向けに調整・機能拡張した改変版です。
 
 オリジナルのカフェ風デザインや画像カスタマイズ機能を残しながら、BMZでの描画互換性、視認性、プレイ環境に合わせた設定の自由度を改善しています。

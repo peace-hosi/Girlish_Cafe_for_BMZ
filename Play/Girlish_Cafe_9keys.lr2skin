@@ -1,0 +1,54 @@
+//,type,title,maker,thumbnail...
+#INFORMATION,4,Girlish Cafe BMZ v5,Johnny / KOZiRO,LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\Girlish_Cafe_9keys.png
+//typeは,,,,
+//0 7KEYS,,,,
+//1 5KEYS,,,,
+//2 14KEYS,,,,
+//3 10KEYS,,,,
+//4 9KEYS,,,,
+//5 MUSICSELECT,,,,
+//6 DECIDE,,,,
+//7 RESULT,,,,
+//8 KEYCONFIG,,,,
+//9 SKINSELECT,,,,
+//10 SOUNDSET,,,,
+//11 THEME,,,,
+//12 7KYS BATTLE,,,,
+//13 5KEYS BATTLE,,,
+//14 9KEYS BATTLE,,,
+
+//カスタマイズ情報,,,,,,,,
+
+//970 スコア表示ノーマル 971 EX
+#CUSTOMOPTION,SCORE TYPE,970,NORMAL,EX
+
+//画像追加型カスタマイズ
+#CUSTOMFILE,DISPLAY JUDGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\judge\*.png,OFF
+#CUSTOMFILE,FRAME,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame\*.png,DEFAULT
+#CUSTOMFILE,BOMB,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bomb\*.png,DEFAULT
+#CUSTOMFILE,LANE COVER,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\lanecover\*.png,ALICE
+#CUSTOMFILE,PROGRESS BAR,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\progressbar\*.png,HONEY
+#CUSTOMFILE,OBJECT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\object\*.png,SWEETS
+#CUSTOMFILE,GROOVE GAUGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\gauge\*.png,DEFAULT
+#CUSTOMFILE,NUMBER,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\number\*.png,DEFAULT
+#CUSTOMFILE,FULL COMBO,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\fullcombo\*.png,DEFAULT
+#CUSTOMFILE,TITLE TOP,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\emblem\*.png,RABBIT
+#CUSTOMFILE,BGA BASE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bga_base\*.png,GIRL_01
+#CUSTOMFILE,EFFECTOR OFF,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\effector\*.png,RHYTHM TIMER
+#CUSTOMFILE,MASCOT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\mascot\*.png,RABBIT
+
+
+//INFORMATIONとCUSTOMIZEの終了時に入れてください。,,,,,,,,
+//必須ではありませんが、起動が少しばかり高速になります。,,,,,,,,
+// BMZ custom offsets: x,y,w,h,r,a
+#CUSTOMOFFSET,FAST/SLOW offset,100,1,1,1,1,0,1
+#CUSTOMOFFSET,Mascot offset,102,1,1,1,1,0,1
+
+#ENDOFHEADER,,,,,,,,
+
+
+//#CUSTOMOPTIONで設定したoption値は、#includeで参照しているスキンにも有効です,,,
+
+//スキン分岐,,,
+
+#INCLUDE,LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\_csv\Girlish_Cafe_L_9keys.csv

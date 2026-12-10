@@ -1,4 +1,4 @@
-# Girlish Cafe BMZ v5
+# Girlish Cafe for BMZ
 
 LR2用プレイスキン「Girlish Cafe」（Ver.2014_05_10）をベースに、[BMZ Player](https://github.com/hyrorre/bmz-player) 向けに調整・機能拡張した改変版です。
 
@@ -14,12 +14,17 @@ LR2用プレイスキン「Girlish Cafe」（Ver.2014_05_10）をベースに、
 
 ## 導入方法
 
-1. `Girlish_Cafe_BMZ_v5` フォルダをBMZ Playerの `skins` フォルダに配置します。
-2. スキン一覧を更新し、プレイモードごとにGirlish Cafe BMZ v5を選択します。
-3. BMZの `LR2 Resolution` は **Auto** に設定してください。
-4. 旧版から更新する場合は、5K・7K・9Kそれぞれの位置・サイズのオフセットを一度デフォルト（0）に戻すことを推奨します。旧版で設定した補正値が残っていると、変更後の基準座標に二重に補正がかかる場合があります。
+1. [GitHubリポジトリ](https://github.com/peace-hosi/Girlish_Cafe_for_BMZ) の **Code → Download ZIP** から取得し、展開した `Girlish_Cafe_for_BMZ-main` を `Girlish_Cafe_for_BMZ` にリネームします。Gitで取得する場合は下記コマンドを使用できます。
+2. BMZ Playerの **F1 → 設定 → スキン → 追加スキンのフォルダーを開く** から配置先を開き、`Girlish_Cafe_for_BMZ` フォルダごと配置します。
+3. スキン一覧を更新し、プレイモードごとにGirlish Cafeの対応スキンを選択します。
+4. BMZの `LR2 Resolution` は **Auto** に設定してください。
+5. 旧版から更新する場合は、5K・7K・9Kそれぞれの位置・サイズのオフセットを一度デフォルト（0）に戻すことを推奨します。旧版で設定した補正値が残っていると、変更後の基準座標に二重に補正がかかる場合があります。
 
-フォルダ名はCSV内の参照パスと対応しているため、変更しないでください。既存のスキン設定はBMZ側に保存されるので、更新時に新しい初期値が自動適用されない場合があります。
+```bash
+git clone https://github.com/peace-hosi/Girlish_Cafe_for_BMZ.git
+```
+
+フォルダ名は `Girlish_Cafe_for_BMZ` に統一してください。旧版の `.lr2skin` / `.csv` には旧フォルダ名 `Girlish_Cafe_BMZ_v5` の参照が残っている場合があります。旧ファイルを混在させる場合は画像・INCLUDE等の参照パスも確認してください。既存のスキン設定はBMZ側に保存されるので、更新時に新しい初期値が自動適用されない場合があります。
 
 ## オリジナルからの主な変更点
 
@@ -45,12 +50,9 @@ LR2用プレイスキン「Girlish Cafe」（Ver.2014_05_10）をベースに、
 - 9KEYSは9鍵用の独立したレイアウトを維持し、共通の機能追加・描画修正を反映。
 - 新規ノーツ画像 `Photon2.png` を追加し、OBJECTの初期値に設定。
 
-#### 7KEYSのレーン構成（基準幅）
+#### 5KEYS・7KEYSのレーン構成（基準幅）
 
-```text
-左皿  [ SC 78 ][1 45][2 35][3 45][4 35][5 45][6 35][7 45]
-右皿  [1 45][2 35][3 45][4 35][5 45][6 35][7 45][ SC 78 ]
-```
+![左右皿・5KEYSと7KEYSのレーン配置](docs/images/lane-layout.png)
 
 ※ 数値はスキンの基準解像度上のピクセル数です。実際の表示サイズは解像度・オフセット設定に依存します。
 
@@ -93,6 +95,8 @@ FRAMEに `#ORIGINAL` を追加し、オリジナルの上部装飾を残すDEFAU
 - レーザーは基準長528px（100%）から判定ライン側を固定して長さを変更。
 - 鍵盤を押したとき・離したときのレーザーアニメーションを維持。
 - 5K・7K・9K、および左右皿の各レイアウトに倍率設定を反映。
+
+![ボムサイズとレーザーの長さの比較](docs/images/effect-scales.png)
 
 ### 6. グルーヴゲージ・スコアグラフ
 
@@ -187,6 +191,8 @@ BMZのAll offsetで全体を移動した場合、回転するホットケーキ�
 | 0 | 中央 (X:0) |
 | +12 | 右寄せ (X:12) |
 
+![All offsetと皿補正プリセットの関係](docs/images/turntable-offset.png)
+
 **2つの設定は自動連動しません。** All offsetのXを手動で設定したうえで、対応する皿補正プリセットを選択してください。Y・W・Hや上記以外のXの値に対する自動補正はありません。
 
 9KEYSにはターンテーブルがないため、皿補正の設定もありません。
@@ -196,6 +202,8 @@ BMZのAll offsetで全体を移動した場合、回転するホットケーキ�
 ### FRAMEによる実際のノーツ表示時間の違い
 
 DEFAULTの上部装飾はノーツを覆いますが、BMZのSUDDEN+設定には含まれません。そのため、同じ緑数字でもDEFAULTでは `#ORIGINAL` より実際にノーツを認識できる時間が短くなる場合があります。
+
+![フレームの装飾による可視範囲と実質的な緑数字の違い](docs/images/frame-visibility.png)
 
 現行のLR2 CSV互換処理では、判定ラインを維持したままレーン上端を独立して指定する方法を確認できていません。BMZ作者へレーン上端指定機能の追加を要望済みです。
 
@@ -245,9 +253,10 @@ BMZの位置・サイズ設定にAll offset、Notes offset、Judge offsetなど�
 ## ファイル構成（主要ファイル）
 
 ```text
-Girlish_Cafe_BMZ_v5/
+Girlish_Cafe_for_BMZ/
 ├── README.md
 ├── read me.txt                         # 原作者の説明・権利表記
+├── docs/images/                        # README用の説明図
 └── Play/
     ├── Girlish_Cafe.lr2skin             # 7KEYS
     ├── Girlish_Cafe_5keys.lr2skin       # 5KEYS
@@ -287,7 +296,7 @@ Girlish_Cafe_BMZ_v5/
 - 原作：Girlish Cafe skin（Ver.2014_05_10） / Johnny
 - 原作のベーススキン：OVER ACTiVE DX 3（ver1.20） / KOZiRO
 - BMZ Player：[hyrorre/bmz-player](https://github.com/hyrorre/bmz-player)
-- BMZ向け改変：<!-- 公開時の名義をここに記載 -->
+- BMZ向け改変：[peace-hosi](https://github.com/peace-hosi)
 
 原作者の `read me.txt` には、スキンの権利を概ね放棄し、改変等は自己責任で自由に行ってよい旨が記載されています。原作者およびベーススキン作者に感謝いたします。
 

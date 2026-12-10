@@ -1,5 +1,5 @@
 //,type,title,maker,thumbnail...
-#INFORMATION,4,Girlish Cafe BMZ v5,Johnny / KOZiRO,LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\Girlish_Cafe_9keys.png
+#INFORMATION,4,Girlish Cafe BMZ v5,Johnny / KOZiRO,LR2files\Theme\Girlish_Cafe_for_BMZ\Play\Girlish_Cafe_9keys.png
 #RESOLUTION,1
 //typeは,,,,
 //0 7KEYS,,,,
@@ -24,19 +24,19 @@
 #CUSTOMOPTION,SCORE TYPE,970,EX,NORMAL
 
 //画像追加型カスタマイズ
-#CUSTOMFILE,DISPLAY JUDGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\judge\*|1P|.png,OFF
-#CUSTOMFILE,FRAME,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|,#ORIGINAL
-#CUSTOMFILE,BOMB,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bomb\*|1P|.png,DEFAULT
-#CUSTOMFILE,LANE COVER,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\lanecover\*|1P|.png,ALICE
-#CUSTOMFILE,PROGRESS BAR,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\progressbar\*|1P|.png,HONEY
-#CUSTOMFILE,OBJECT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\object\*|1P|.png,Photon2
-#CUSTOMFILE,GROOVE GAUGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\gauge\*|1P|.png,DEFAULT
-#CUSTOMFILE,NUMBER,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\number\*|1P|.png,DEFAULT
-#CUSTOMFILE,FULL COMBO,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\fullcombo\*|1P|.png,DEFAULT
-#CUSTOMFILE,TITLE TOP,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\emblem\*|1P|.png,RABBIT
-#CUSTOMFILE,BGA BASE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bga_base\*|1P|.png,GIRL_01
-#CUSTOMFILE,EFFECTOR OFF,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\effector\*|1P|.png,RHYTHM TIMER
-#CUSTOMFILE,MASCOT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\mascot\*|1P|.png,RABBIT
+#CUSTOMFILE,DISPLAY JUDGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\judge\*|1P|.png,OFF
+#CUSTOMFILE,FRAME,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\frame_layout\*|1P|,#ORIGINAL
+#CUSTOMFILE,BOMB,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\bomb\*|1P|.png,DEFAULT
+#CUSTOMFILE,LANE COVER,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\lanecover\*|1P|.png,ALICE
+#CUSTOMFILE,PROGRESS BAR,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\progressbar\*|1P|.png,HONEY
+#CUSTOMFILE,OBJECT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\object\*|1P|.png,Photon2
+#CUSTOMFILE,GROOVE GAUGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\gauge\*|1P|.png,DEFAULT
+#CUSTOMFILE,NUMBER,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\number\*|1P|.png,DEFAULT
+#CUSTOMFILE,FULL COMBO,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\fullcombo\*|1P|.png,DEFAULT
+#CUSTOMFILE,TITLE TOP,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\emblem\*|1P|.png,RABBIT
+#CUSTOMFILE,BGA BASE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\bga_base\*|1P|.png,GIRL_01
+#CUSTOMFILE,EFFECTOR OFF,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\effector\*|1P|.png,RHYTHM TIMER
+#CUSTOMFILE,MASCOT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\mascot\*|1P|.png,RABBIT
 
 
 //INFORMATIONとCUSTOMIZEの終了時に入れてください。,,,,,,,,
@@ -60,4 +60,4 @@
 
 //スキン分岐,,,
 
-#INCLUDE,LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\_csv\Girlish_Cafe_L_9keys.csv
+#INCLUDE,LR2files\Theme\Girlish_Cafe_for_BMZ\Play\_csv\Girlish_Cafe_L_9keys.csv

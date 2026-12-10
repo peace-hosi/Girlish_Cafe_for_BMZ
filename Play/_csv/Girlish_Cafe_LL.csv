@@ -38,25 +38,25 @@
 
 //[画像定義],,,,,,,,,,,,,,,,,,,,,
 //画像定義,filename,,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bomb\*|1P|.png,			//0,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\disablelane\*|1P|.png,		//1,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|\frame.png,			//2,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\fullcombo\*|1P|.png,		//3,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\gauge\*|1P|.png,			//4,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\lanecover\*|1P|.png,		//5,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\object\*|1P|.png,			//6,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\turntable\*|1P|.png,		//7,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\judge\*|1P|.png,			//8,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\number\*|1P|.png,			//9,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\progressbar\*|1P|.png,		//10,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\_parts\close.png,		//11,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\_parts\parts.png,		//12,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\effector\*|1P|.png,		//13,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\emblem\*|1P|.png,			//14,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bga_base\*|1P|.png,			//15,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\mascot\*|1P|.png,			//16,,,,,,,,,,,,,,,,,,,
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\_parts\bmz_fastslow.png
-#IMAGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\_parts\bmz_gauge_ex.png
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\bomb\*|1P|.png,			//0,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\disablelane\*|1P|.png,		//1,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\frame_layout\*|1P|\frame.png,			//2,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\fullcombo\*|1P|.png,		//3,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\gauge\*|1P|.png,			//4,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\lanecover\*|1P|.png,		//5,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\object\*|1P|.png,			//6,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\turntable\*|1P|.png,		//7,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\judge\*|1P|.png,			//8,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\number\*|1P|.png,			//9,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\progressbar\*|1P|.png,		//10,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\_parts\close.png,		//11,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\_parts\parts.png,		//12,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\effector\*|1P|.png,		//13,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\emblem\*|1P|.png,			//14,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\bga_base\*|1P|.png,			//15,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\mascot\*|1P|.png,			//16,,,,,,,,,,,,,,,,,,,
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\_parts\bmz_fastslow.png
+#IMAGE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\_parts\bmz_gauge_ex.png
 
 //[フォント定義],,,,,,,,,,,,,,,,,,,,,
 //,size,thick,type,name,,,,,,,,,,,,,,,,,
@@ -65,12 +65,12 @@
 #FONT,12,5,2,ヒラギノ角ゴ7,,,,,,,,,,,,,,,,,
 
 //パスの次を1とすると、画像フォント使用不可設定が無効になり、かならず使用されます,,,,,,,,,,,,,,,,,,,,,
-#LR2FONT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\font\00\font.lr2font,,,,,			//0,,,,,,,,,,,,,,,
-#LR2FONT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\font\01\font.lr2font,,,,,		//1,,,,,,,,,,,,,,,
-#LR2FONT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\font\02\font.lr2font,,,,,			//2,,,,,,,,,,,,,,,
-#LR2FONT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\font\03\font.lr2font,,,,,		//3,,,,,,,,,,,,,,,
-#LR2FONT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\font\04\font.lr2font,,,,,			//4,,,,,,,,,,,,,,,
-#LR2FONT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\font\05\font.lr2font,,,,,			//5,,,,,,,,,,,,,,,
+#LR2FONT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\font\00\font.lr2font,,,,,			//0,,,,,,,,,,,,,,,
+#LR2FONT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\font\01\font.lr2font,,,,,		//1,,,,,,,,,,,,,,,
+#LR2FONT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\font\02\font.lr2font,,,,,			//2,,,,,,,,,,,,,,,
+#LR2FONT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\font\03\font.lr2font,,,,,		//3,,,,,,,,,,,,,,,
+#LR2FONT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\font\04\font.lr2font,,,,,			//4,,,,,,,,,,,,,,,
+#LR2FONT,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\font\05\font.lr2font,,,,,			//5,,,,,,,,,,,,,,,
 
 //[画像配置],,,,,,,,,,,,,,,,,,,,,
 
@@ -2528,7 +2528,7 @@
 
 //タイトル,,,,,,,,,,,,,,,,,,,,,
 //SRC定義,(NULL),font,st,align,edit,,,,,,,,,,,,,,,,
-#INCLUDE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|\title.csv
+#INCLUDE,.\LR2files\Theme\Girlish_Cafe_for_BMZ\Play\frame_layout\*|1P|\title.csv
 
 ////////////////////////////////////////////////////////////////////////////////////////////////,,,,,,,,,,,,,,,,,,,,,
 

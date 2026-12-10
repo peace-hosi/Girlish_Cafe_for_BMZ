@@ -20,16 +20,16 @@
 
 //カスタマイズ情報,,,,,,,,
 
-//970 スコア表示ノーマル 971 EX
-#CUSTOMOPTION,SCORE TYPE,970,NORMAL,EX
+//970 EX 971 スコア表示ノーマル
+#CUSTOMOPTION,SCORE TYPE,970,EX,NORMAL
 
 //画像追加型カスタマイズ
 #CUSTOMFILE,DISPLAY JUDGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\judge\*|1P|.png,OFF
-#CUSTOMFILE,FRAME,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|,DEFAULT
+#CUSTOMFILE,FRAME,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\frame_layout\*|1P|,#ORIGINAL
 #CUSTOMFILE,BOMB,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\bomb\*|1P|.png,DEFAULT
 #CUSTOMFILE,LANE COVER,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\lanecover\*|1P|.png,ALICE
 #CUSTOMFILE,PROGRESS BAR,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\progressbar\*|1P|.png,HONEY
-#CUSTOMFILE,OBJECT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\object\*|1P|.png,SWEETS
+#CUSTOMFILE,OBJECT,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\object\*|1P|.png,Photon2
 #CUSTOMFILE,GROOVE GAUGE,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\gauge\*|1P|.png,DEFAULT
 #CUSTOMFILE,NUMBER,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\number\*|1P|.png,DEFAULT
 #CUSTOMFILE,FULL COMBO,.\LR2files\Theme\Girlish_Cafe_BMZ_v5\Play\fullcombo\*|1P|.png,DEFAULT
@@ -44,6 +44,14 @@
 // BMZ custom offsets: x,y,w,h,r,a
 #CUSTOMOFFSET,FAST/SLOW offset,100,1,1,1,1,0,1
 #CUSTOMOFFSET,Mascot offset,102,1,1,1,1,0,1
+
+// BMZ effect size presets (100% = original geometry)
+#CUSTOMOPTION,BOMB SIZE,980,100%,25%,50%,75%,125%,150%
+#CUSTOMOPTION,LASER LENGTH,986,100%,25%,50%,75%
+
+// BMZ display preferences (first item is the default)
+#CUSTOMOPTION,Score Graph,990,On,Off
+#CUSTOMOPTION,FAST/SLOW,992,ON,OFF
 
 #ENDOFHEADER,,,,,,,,
 

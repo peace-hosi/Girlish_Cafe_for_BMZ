@@ -16,6 +16,8 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 
 ### 導入方法
 
+#### 通常の方法
+
 1. [ZIPをダウンロード](https://github.com/peace-hosi/Girlish_Cafe_for_BMZ/archive/refs/heads/main.zip)して展開します。
 2. 展開した `Girlish_Cafe_for_BMZ-main` を **`Girlish_Cafe_for_BMZ`** にリネームします。
 3. BMZ Playerの **F1 → 設定 → スキン → 追加スキンのフォルダーを開く** から配置先を開き、上記フォルダごと配置します。
@@ -23,6 +25,15 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 5. **LR2 ResolutionはAuto、位置・サイズのオフセットはまずすべて0** にしてください。
 
 > フォルダ名は変更しないでください。すでに旧版を使っている場合は、旧版のファイルを混在させず、保存済みのスキン設定も確認してください。
+
+#### gitが分かる方へ
+
+一度クローンしておけば、mainブランチをpullするだけでアップデートできます。独自に変更を加えない場合は楽なのでおすすめします。
+
+1. BMZ Playerの **F1 → 設定 → スキン → 追加スキンのフォルダーを開く** から配置先を開きます。
+2. `https://github.com/peace-hosi/Girlish_Cafe_for_BMZ.git` をクローンします。
+3. スキン一覧を更新し、プレイモードごとにGirlish Cafeを選択します。
+4. **LR2 ResolutionはAuto、位置・サイズのオフセットはまずすべて0** にしてください。
 
 ### 1P・2Pの選び方
 

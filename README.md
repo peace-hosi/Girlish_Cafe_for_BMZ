@@ -12,7 +12,7 @@ LR2用プレイスキン「Girlish Cafe」（Ver.2014_05_10）をベースに、
 
 **まず使ってみたい方は、この章だけでOKです。**
 
-BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS / 9KEYSに対応し、5KEYS・7KEYSでは左皿・右皿を選択できます。
+BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS / 9KEYSに対応しています。**5KEYS・7KEYSは1P（左側配置）・2P（右側配置）の両方に対応し、それぞれ左皿・右皿を選択できます。** 9KEYSは従来のレイアウトのみです。
 
 ### 導入方法
 
@@ -24,6 +24,19 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 
 > フォルダ名は変更しないでください。すでに旧版を使っている場合は、旧版のファイルを混在させず、保存済みのスキン設定も確認してください。
 
+### 1P・2Pの選び方
+
+5KEYS・7KEYSでは、BMZのスキン選択画面でプレイエリアの配置を選び、`SCRATCH` で皿の位置を切り替えます。
+
+| 配置 | 選択するスキン | 皿の初期値 |
+| --- | --- | --- |
+| 1P（左側） | 通常版のGirlish Cafe | LEFT |
+| 2P（右側） | スキン名の末尾に `(2P)` が付く版 | RIGHT |
+
+2P版ではレーンが右側、BGAが左側に配置されます。FRAMEの `#ORIGINAL` / `DEFAULT` も従来どおり切り替えられます。
+
+※ 2P版はシングルプレイ用の右側レイアウトです。DPや2人同時プレイ用のスキンではありません。
+
 ### スキン設定
 
 初期値のままでもプレイできます。スキン設定画面で変更したい項目だけ調整してください。すでに保存された設定がある場合は、そちらが優先されます。
@@ -32,7 +45,7 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 
 | 項目 | 初期値 | 説明 |
 | --- | --- | --- |
-| SCRATCH | LEFT | LEFT / RIGHT（5K・7Kのみ） |
+| SCRATCH | 1P: LEFT / 2P: RIGHT | LEFT / RIGHT（5K・7Kのみ） |
 | SCORE TYPE | EX | EX / NORMAL |
 | Score Graph | On | スコアグラフの表示 |
 | FAST/SLOW | ON | 独自の早い・遅い判定表示 |
@@ -61,7 +74,8 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 | TITLE TOP | RABBIT.png | ロード終了後のロゴ |
 | BGA BASE | GIRL_01.png | BGA開始前の画像 |
 | EFFECTOR OFF | RHYTHM TIMER.png | リズムタイマー |
-| MASCOT | RABBIT.png | マスコット |
+| MASCOT | RABBIT.png | 1P・9KEYS用マスコット |
+| MASCOT (2P) | RABBIT_2P.png | 2P用の左右反転マスコット |
 
 画像カスタマイズにはランダム選択も利用できます。素材が1種類だけの項目もあります。
 
@@ -103,6 +117,8 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 | 症状 | 確認すること |
 | --- | --- |
 | 画像が出ない・スキンが崩れる | フォルダ名が `Girlish_Cafe_for_BMZ` か確認。LR2 ResolutionをAutoに。 |
+| レーンを右側に配置したい | 5K・7Kの `(2P)` 版を選択。SCRATCHで皿の位置も変更可能。 |
+| 2Pでマスコットの向きがおかしい | `MASCOT (2P)` で反転版を選択し、保存済み設定も確認。 |
 | 位置やサイズがおかしい | 位置・サイズの設定を一度デフォルトに戻す（各キー数ごと）。 |
 | 全体を左右に寄せると皿がずれる | All offsetと皿補正をセットで設定。 |
 | 同じ緑数字なのにノーツが速く感じる | FRAMEを `#ORIGINAL` に変更して比較。 |
@@ -129,7 +145,8 @@ SUDDEN+を装飾以下の位置に設定する場合は大丈夫です。
 
 - BMZ Player 0.5.5を基準に開発（以降の互換バージョンを含む）。
 - LR2 CSV形式（`.lr2skin` / `.csv`）。
-- 5K・7Kは左右皿のCSVを共用し、9Kは独立したCSVを使用。
+- 5K・7Kは1P・2Pそれぞれで左右皿のCSVを共用（LL / LR / RL / RR）。9Kは独立したCSVを使用。
+- 2P版はSPの右側レイアウトであり、DP・BATTLE用ではありません。
 - 基準解像度1280 × 720（HD）、4:3フレームを960 × 720で中央配置。
 - BMZ固有の命令・参照IDを使用しているため、LR2や他のBMSプレイヤーでの完全な互換性は保証しません。
 
@@ -180,7 +197,7 @@ FRAMEに `#ORIGINAL` を追加し、オリジナルの上部装飾を残すDEFAU
 
 - フレームに応じてタイトルとWelcome表示の座標を切り替え。
 - DEFAULTでは `SINGLE`、`5KEYS / 7KEYS / 9KEYS`、`DIFFICULTY` と譜面難易度（BEGINNER / NORMAL / HYPER / ANOTHER / INSANE）の表示を復元。
-- `frame_layout` フォルダにフレーム画像と専用の `title.csv` を配置し、`#CUSTOMFILE` と `#INCLUDE` を連動させる構成に変更。FRAMEの選択肢はフォルダ名に対応します。
+- `frame_layout`（1P・9K）および `frame_layout_2P`（2P）フォルダにフレーム画像と専用の `title.csv` を配置し、`#CUSTOMFILE` と `#INCLUDE` を連動させる構成に変更。FRAMEの選択肢はフォルダ名に対応します。
 - フレームのランダム選択時も対応するタイトルレイアウトを読み込む設計。
 - 初期フレームは `#ORIGINAL`。
 
@@ -226,13 +243,13 @@ FRAMEに `#ORIGINAL` を追加し、オリジナルの上部装飾を残すDEFAU
 - 左皿・右皿の皿本体とフォークの位置を新レーン幅に合わせて調整。
 - 回転部分は54 × 54pxの描画サイズに調整。
 - TURN TABLEのランダム選択が動作するよう画像参照を修正。
-- 全体移動によって回転部分と皿本体の位置がずれる問題に対し、補正プリセットを追加（[皿補正の設定](#皿と回転部分がずれる)を参照）。
+- 全体移動によって回転部分と皿本体の位置がずれる問題に対し、補正プリセットを追加（[皿補正の設定](#全体を左右へ移動したい場合)を参照）。
 
 #### 8. マスコット・AUTO PLAY・各種配置
 
 - `Mascot offset` を追加し、マスコットと影の位置・サイズ・透明度を調整可能に変更。
 - AUTO PLAY表示の位置とサイズを調整し、登場アニメーションを維持。
-- 5K・7Kの左皿版と右皿版でAUTO PLAY表示を統一（最終表示：X=355、Y=361、107 × 22px）。
+- 1Pの5K・7Kの左皿版と右皿版でAUTO PLAY表示を統一（最終表示：X=355、Y=361、107 × 22px）。2P版は右側のレーン配置に合わせて移動。
 - 9KEYSのAUTO PLAY表示も調整済み（最終表示：X=326、Y=603、143 × 29px）。5K・7Kとは別の配置です。
 - オフセットをすべて0にした状態を配布版の基準とし、従来手動で補正していた位置をスキン側の座標に反映。
 
@@ -242,6 +259,28 @@ FRAMEに `#ORIGINAL` を追加し、オリジナルの上部装飾を残すDEFAU
 - FRAMEとTURN TABLEを含む、各モードで利用可能な画像カスタマイズ項目のランダム選択に対応する構成に変更。
 - 5K・7Kでは15項目、9Kでは皿関連を除く13項目の画像カスタマイズを定義。
 - 実際に選択できる素材が1種類だけの項目もあります。
+
+#### 10. 2Pレイアウトの追加
+
+5KEYS・7KEYSに、プレイエリアを右側へ配置する2P用スキンを追加しました。既存の1P版も引き続き利用できます。
+
+| CSV | プレイエリア | スクラッチ |
+| --- | --- | --- |
+| LL | 左側（1P） | 左皿 |
+| LR | 左側（1P） | 右皿 |
+| RL | 右側（2P） | 左皿 |
+| RR | 右側（2P） | 右皿 |
+
+- LL・LRをベースにRL・RRを追加。5KEYS・7KEYSの2P用登録ファイルを独立させ、右皿を初期値に設定。
+- 2P専用の `#ORIGINAL` / `DEFAULT` フレームおよびタイトル・Welcome表示を追加。
+- レーン、ノーツ、鍵盤パネル、ターンテーブル、判定、FAST/SLOW、AUTO PLAY、各種エフェクトを右側に配置し、BGA・スコア表示・スコアグラフなどを左側へ再配置。
+- レーン・ノーツの基準X座標は1P版から+480px、BGAは-432pxを基本に移動。画面全体の反転ではなく各パーツを再配置し、鍵盤の順序や文字の向きを維持。
+- 既存の5KEYS用CLOSEカーテン、右皿時の使用レーン移動、BOMB SIZE・LASER LENGTHなどの設定を引き継ぐ。
+- マスコットの左右反転素材を `mascot_2P_mirror` に分離し、2P専用の `MASCOT (2P)` を追加。選択肢はCAT_2P / RABBIT_2P / OFF_2P。ランダム選択も1P用とは分離。
+- `RHYTHM TIMER.png` に追加した左右反転版の吹き出しを2P側で使用。音符の向きは維持し、吹き出しと音符を上へ5px調整。
+- 2P版のグルーヴゲージ一式（背景、本体、数値・発光、猫のシルエット、MAXIMUM、GROOVE GAUGE文字）を初期2P配置から左へ12px調整。
+
+2P版も内部的にはシングルプレイとして扱うため、ノーツ・タイマーの1P用参照IDは維持しています。
 
 ### 既知の問題・技術的な注意事項
 
@@ -286,6 +325,8 @@ BMZの位置・サイズ設定にAll offset、Notes offset、Judge offsetなど�
 | 難易度表表示（試験・撤去済み） | 全所属難易度表の記号とレベル（ref 20400）をBGA右側に表示するSCROLL / STATIC / OFFを試作。CSVのテキスト回転・文字列加工に制約があるため撤去 |
 | SCORE TYPE | 初期値をEXに変更し、条件分岐を更新 |
 | リポジトリ名対応 | スキン登録・CSVの参照パスを `Girlish_Cafe_for_BMZ` に統一 |
+| 2P対応 | 5K・7Kの右側配置を追加（RL・RR）。専用FRAMEと各種表示の再配置、右皿を初期値に設定 |
+| 2P素材・配置調整 | マスコット・リズムタイマーの左右反転対応、タイマーを上へ5px、ゲージ一式を左へ12px調整 |
 
 #### 今後の検討事項（未実装）
 
@@ -303,12 +344,16 @@ Girlish_Cafe_for_BMZ/
 ├── read me.txt                         # 原作者の説明・権利表記
 ├── docs/images/                        # README用の説明図
 └── Play/
-    ├── Girlish_Cafe.lr2skin             # 7KEYS
-    ├── Girlish_Cafe_5keys.lr2skin       # 5KEYS
+    ├── Girlish_Cafe.lr2skin             # 7KEYS / 1P
+    ├── Girlish_Cafe_2P.lr2skin          # 7KEYS / 2P
+    ├── Girlish_Cafe_5keys.lr2skin       # 5KEYS / 1P
+    ├── Girlish_Cafe_5keys_2P.lr2skin    # 5KEYS / 2P
     ├── Girlish_Cafe_9keys.lr2skin       # 9KEYS
     ├── _csv/
-    │   ├── Girlish_Cafe_LL.csv          # 5K/7K 左皿
-    │   ├── Girlish_Cafe_LR.csv          # 5K/7K 右皿
+    │   ├── Girlish_Cafe_LL.csv          # 5K/7K 1P・左皿
+    │   ├── Girlish_Cafe_LR.csv          # 5K/7K 1P・右皿
+    │   ├── Girlish_Cafe_RL.csv          # 5K/7K 2P・左皿
+    │   ├── Girlish_Cafe_RR.csv          # 5K/7K 2P・右皿
     │   └── Girlish_Cafe_L_9keys.csv    # 9K
     ├── _parts/
     │   ├── parts.png                    # 共通パーツ・改修済み鍵盤パネル
@@ -322,6 +367,19 @@ Girlish_Cafe_for_BMZ/
     │   └── #ORIGINAL/
     │       ├── frame.png
     │       └── title.csv
+    ├── frame_layout_2P/                 # 2P専用フレーム
+    │   ├── DEFAULT/
+    │   │   ├── frame.png
+    │   │   └── title.csv
+    │   └── #ORIGINAL/
+    │       ├── frame.png
+    │       └── title.csv
+    ├── mascot/                          # 1P・9K用マスコット
+    ├── mascot_2P_mirror/                # 2P用左右反転素材
+    │   ├── CAT_2P.png
+    │   ├── RABBIT_2P.png
+    │   └── OFF_2P.png
+    ├── effector/                        # RHYTHM TIMER.png（2P反転素材を含む）
     ├── object/                          # Photon2などのノーツ素材
     ├── turntable/                       # ホットケーキ・ドーナツ素材
     └── ...                              # その他の既存素材
@@ -331,9 +389,10 @@ Girlish_Cafe_for_BMZ/
 
 - `.lr2skin` と `.csv` はShift_JIS（CP932）、CRLF、BOMなしを維持してください。
 - 本READMEはUTF-8です。
-- FRAME別のタイトル・Welcome・難易度ラベルは `frame_layout` 内の `title.csv` を編集します。
+- FRAME別のタイトル・Welcome・難易度ラベルは、1P・9Kは `frame_layout`、2Pは `frame_layout_2P` 内の `title.csv` を編集します。
 - 5K・7KはCSVを共用しているため、キー数限定の変更は条件160（7K）/ 161（5K）を区別してください。
-- 5K・7Kの皿は左右別のCSVなので、共通機能を変更した場合は両方に反映してください。
+- 5K・7Kの共通機能を変更した場合は、LL・LR・RL・RRの4ファイルに反映してください。
+- SCRATCHの条件IDは1Pと2Pで逆です（1P：900=LEFT、901=RIGHT / 2P：900=RIGHT、901=LEFT）。共通化する場合は注意してください。
 - 配布時には `.git` や不要なバックアップファイルを除外し、原作者の説明書は残してください。
 - 現行の参照パスは `Girlish_Cafe_for_BMZ` に統一済みです。旧版（`Girlish_Cafe_BMZ_v5`）のファイルを混在させないよう注意してください。
 
@@ -350,4 +409,4 @@ Girlish_Cafe_for_BMZ/
 
 ---
 
-記載基準：2026-12-11時点のCSV版（SCORE TYPEのEX初期値変更・リポジトリ名対応まで）。
+記載基準：2026-12-11時点のCSV版（5KEYS・7KEYSの2P対応、反転素材・ゲージ位置調整まで）。

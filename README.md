@@ -48,7 +48,7 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 | SCRATCH | 1P: LEFT / 2P: RIGHT | LEFT / RIGHT（5K・7Kのみ） |
 | SCORE TYPE | EX | EX / NORMAL |
 | Score Graph | On | スコアグラフの表示 |
-| FAST/SLOW | ON | 独自の早い・遅い判定表示 |
+| FAST/SLOW | ON | 独自のFAST/SLOW判定表示 |
 | DISPLAY JUDGE | OFF.png | 判定情報の表示素材 |
 | FRAME | #ORIGINAL | レーン上部を開放。DEFAULTは従来の装飾あり |
 | OBJECT | Photon2.png | ノーツなどの素材 |
@@ -118,7 +118,6 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 | --- | --- |
 | 画像が出ない・スキンが崩れる | フォルダ名が `Girlish_Cafe_for_BMZ` か確認。LR2 ResolutionをAutoに。 |
 | レーンを右側に配置したい | 5K・7Kの `(2P)` 版を選択。SCRATCHで皿の位置も変更可能。 |
-| 2Pでマスコットの向きがおかしい | `MASCOT (2P)` で反転版を選択し、保存済み設定も確認。 |
 | 位置やサイズがおかしい | 位置・サイズの設定を一度デフォルトに戻す（各キー数ごと）。 |
 | 全体を左右に寄せると皿がずれる | All offsetと皿補正をセットで設定。 |
 | 同じ緑数字なのにノーツが速く感じる | FRAMEを `#ORIGINAL` に変更して比較。 |
@@ -280,7 +279,7 @@ FRAMEに `#ORIGINAL` を追加し、オリジナルの上部装飾を残すDEFAU
 - マスコットの左右反転素材を `mascot_2P_mirror` に分離し、2P専用の `MASCOT (2P)` を追加。選択肢はCAT_2P / RABBIT_2P / OFF_2P。ランダム選択も1P用とは分離。
 - `RHYTHM TIMER.png` に追加した左右反転版の吹き出しを2P側で使用。音符の向きは維持し、吹き出しと音符を上へ5px調整。
 - 2Pのグルーヴゲージは右端をMIN、左端をMAXとし、通常・HARD・EX-HARDの各ゲージを右から左へ増加するように変更。`#SRC_GROOVEGAUGE` / `#SRC_GROOVEGAUGE_EX` の `add_x` に -6 を指定。
-- ゲージ背景・猫（通常時・MAXIMUM時）・GROOVE GAUGE文字は `parts.png` 内の2P専用素材を直接参照。猫の切り出し範囲を修正し、隣接素材の緑色の線が混入しないよう調整。数値・発光の位置も％記号に合わせて調整。
+- ゲージ背景・猫（通常時・MAXIMUM時）・GROOVE GAUGE文字は `parts.png` 内の2P専用素材を直接参照。数値・発光の位置も％記号に合わせて調整。
 - スコアグラフOFF時およびオートプレイ時のカップケーキは、`parts.png` 内の5KEYS・7KEYSそれぞれの2P用素材を使用。
 - 左下のスコアグラフとYOU・TARGET表示の左右を入れ替え、マスコットとの重なりを軽減。グラフを右側、YOU・TARGETを左側へ配置し、文字素材と数値を独立して調整できる構成に変更。
 - HI-SPEED表示を左へ10px移動するなど、2Pの各表示位置を最終調整。RL・RR間でYOU・TARGETの座標を統一。
@@ -340,10 +339,6 @@ BMZの位置・サイズ設定にAll offset、Notes offset、Judge offsetなど�
 - BMZ側のレーン上端指定への対応による、FRAME間でのノーツ表示時間の統一。
 - 皿の回転と全体オフセットの互換性改善。
 - CSV版からLua版への移植。座標計算や左右皿の共通化、エフェクト倍率の処理、難易度表の文字列加工などを検討中。
-
-現行版には難易度表スクロール表示・DIFFICULTY TABLESオプションは含まれていません。試験版で追加された `Play/_csv/difficulty_tables.csv` が残っている場合は削除可能です。
-
-また、2P対応の試験パッチで追加した `Play/_parts/2p_additional_patch.png` と `Play/_parts/gauge_2P_patch.png` は現行CSV・lr2skinから参照されていません。2P専用素材は `parts.png` を直接参照するため、この2ファイルも削除可能です。
 
 ### ファイル構成（主要ファイル）
 

@@ -105,6 +105,8 @@ BMZ Player 0.5.5を基準に開発したプレイスキンです。5KEYS / 7KEYS
 
 #### 全体を左右へ移動したい場合
 
+当スキンはアスペクト比が4:3です。普段16:9でプレイされている方は、プレイ画面全体の位置移動を推奨します。
+
 ![All offset 左寄せ](docs/images/ss_left.png)
 
 ![All offset 中央](docs/images/ss_center.png)
